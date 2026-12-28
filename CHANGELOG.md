@@ -1,7 +1,6 @@
 # Prowide Core - CHANGELOG
 
 #### 10.3.18 - SNAPSHOT
-  * Updated commons-lang3 from 3.20.0 to 3.22.0
   * Updated gson from 2.14.0 to 2.15.0
 
 #### 10.3.17 - July 2026
